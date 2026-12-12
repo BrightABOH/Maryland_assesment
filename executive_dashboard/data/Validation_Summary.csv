@@ -1,0 +1,16 @@
+Check,Status,Detail
+Budget input scope,INFO,Prepared overtime-only extract; full budget coverage cannot be verified
+Overtime exact duplicate rows,INFO,0; retained pending grain review
+Negative overtime rows,INFO,132; retained as potential accounting adjustments
+Regular earnings,INFO,Not available in prepared overtime-only extract; optional earnings table skipped
+Interstate concentration,INFO,Maryland concentration computed; no verified comparable peer agency shares supplied. No population normalization performed.
+Actual overtime classification,PASS,
+Five selected actual years,PASS,
+Statewide/agency totals reconcile,PASS,
+Agency-year unique,PASS,
+No ratios with invalid denominator,PASS,
+FTE match coverage,INFO,226/226 overtime agency-years with positive matched funded FTE
+Missing-year growth not labeled YoY,PASS,
+DPSCS unit reconciliation,PASS,
+Four benchmark states,PASS,
+Scenario arithmetic,PASS,

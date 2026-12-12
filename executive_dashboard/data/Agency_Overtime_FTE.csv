@@ -1,0 +1,227 @@
+Fiscal Year,Agency Code,Total_Overtime,Number_of_Records,Number_of_Programs,Agency Name,Total_Funded_FTE,_merge,Overtime_per_Funded_FTE
+2019.0,B75,260165.0,3,3,Legislative Branch,751.0,both,346.4247669773635
+2019.0,C00,2040627.0,51,8,Judiciary,4028.5,both,506.54759836167307
+2019.0,C80,421.0,1,1,Office of the Public Defender,888.5,both,0.473832301631964
+2019.0,C81,9512.0,8,7,Office of the Attorney General,269.5,both,35.29499072356215
+2019.0,C82,9.0,1,1,Office of the State Prosecutor,13.0,both,0.6923076923076923
+2019.0,C90,364.0,1,1,Public Service Commission,137.0,both,2.656934306569343
+2019.0,C91,49.0,1,1,Office of People's Counsel,19.0,both,2.5789473684210527
+2019.0,C98,8393.0,1,1,Workers' Compensation Commission,115.0,both,72.98260869565217
+2019.0,D12,837.0,2,1,Department of Disabilities,27.8,both,30.107913669064747
+2019.0,D15,6379.0,2,2,"Executive Department-Boards, Commissions and Offices",67.1,both,95.06706408345754
+2019.0,D16,467.0,1,1,Secretary of State,25.0,both,18.68
+2019.0,D17,4988.0,1,1,Historic St. Mary's City Commission,31.0,both,160.90322580645162
+2019.0,D26,-18.0,1,1,Department of Aging,38.7,both,-0.46511627906976744
+2019.0,D38,13372.0,1,1,State Board of Elections,41.8,both,319.9043062200957
+2019.0,D40,9522.0,6,3,Department of Planning,129.0,both,73.81395348837209
+2019.0,D50,858671.0,13,4,Military Department,297.5,both,2886.2890756302522
+2019.0,D53,189246.0,1,1,Maryland Institute for Emergency Medical Services Systems,94.0,both,2013.2553191489362
+2019.0,D55,57285.0,7,5,Department of Veterans and Military Families,93.0,both,615.9677419354839
+2019.0,D80,17520.0,4,1,Maryland Insurance Administration,259.0,both,67.64478764478764
+2019.0,E00,367701.0,13,9,Comptroller of Maryland,1112.9,both,330.3989576781382
+2019.0,E20,879.0,1,1,State Treasurer's Office,60.0,both,14.65
+2019.0,E50,19589.0,22,5,State Department of Assessments and Taxation,592.3000000000001,both,33.07276717879453
+2019.0,E75,226942.0,3,2,Maryland Lottery and Gaming Control Agency,324.1,both,700.2221536562789
+2019.0,F10,92180.0,5,5,Department of Budget and Management,334.0,both,275.98802395209583
+2019.0,F50,3396.0,2,2,Department of Information Technology,234.6,both,14.475703324808185
+2019.0,G20,46760.0,1,1,Maryland State Retirement and Pension Systems,171.0,both,273.4502923976608
+2019.0,G50,209.0,1,1,Teachers and State Employees Supplemental Retirement Plans,13.0,both,16.076923076923077
+2019.0,H00,675183.0,29,7,Department of General Services,582.0,both,1160.1082474226805
+2019.0,J00,82385425.0,25,15,Department of Transportation,9057.5,both,9095.823902842947
+2019.0,K00,1320212.0,100,16,Department of Natural Resources,1340.3,both,985.0123106767142
+2019.0,L00,159161.0,38,19,Department of Agriculture,352.1,both,452.0335132064754
+2019.0,M00,28093289.0,360,35,Maryland Department of Health,6277.8,both,4475.0213450571855
+2019.0,N00,10297140.0,396,16,Department of Human Services,6120.0,both,1682.5392156862745
+2019.0,P00,396236.0,28,15,Maryland Department of Labor,1451.6999999999998,both,272.94620100571746
+2019.0,Q00,129615611.0,129,41,Department of Public Safety and Correctional Services,10414.4,both,12445.806863573514
+2019.0,R00,956901.0,63,14,State Department of Education,1412.9,both,677.2602448864038
+2019.0,R11,159.0,1,1,Maryland State Library Agency,28.0,both,5.678571428571429
+2019.0,R15,154996.0,7,4,Maryland Public Broadcasting Commission,145.0,both,1068.9379310344827
+2019.0,R62,2641.0,1,1,Maryland Higher Education Commission,57.6,both,45.85069444444444
+2019.0,R99,53924.0,8,1,Maryland School for the Deaf,330.5,both,163.1588502269289
+2019.0,S00,36156.0,16,7,Department of Housing and Community Development,331.0,both,109.23262839879155
+2019.0,T00,20478.0,7,7,Department of Commerce,188.0,both,108.92553191489361
+2019.0,V00,12784059.0,113,9,Department of Juvenile Services,1987.0,both,6433.8495218923
+2019.0,W00,28300874.0,33,5,Department of State Police,2439.5,both,11601.096126255381
+2020.0,B75,211464.0,2,2,Legislative Branch,760.0,both,278.2421052631579
+2020.0,C00,1406544.0,79,9,Judiciary,4048.0,both,347.4664031620553
+2020.0,C80,56413.0,5,4,Office of the Public Defender,888.5,both,63.49240292628025
+2020.0,C81,17394.0,9,8,Office of the Attorney General,275.5,both,63.13611615245009
+2020.0,C90,13993.0,4,4,Public Service Commission,137.0,both,102.13868613138686
+2020.0,C91,1565.0,1,1,Office of People's Counsel,19.0,both,82.36842105263158
+2020.0,C94,1463.0,1,1,Subsequent Injury Fund,17.0,both,86.05882352941177
+2020.0,C98,28033.0,1,1,Workers' Compensation Commission,115.0,both,243.76521739130436
+2020.0,D10,2049.0,1,1,Executive Department - Governor,82.5,both,24.836363636363636
+2020.0,D12,632.0,2,1,Department of Disabilities,28.8,both,21.944444444444443
+2020.0,D15,890.0,2,2,"Executive Department-Boards, Commissions and Offices",70.6,both,12.606232294617564
+2020.0,D16,2862.0,2,1,Secretary of State,26.0,both,110.07692307692308
+2020.0,D17,4831.0,2,1,Historic St. Mary's City Commission,31.0,both,155.83870967741936
+2020.0,D21,51.0,1,1,Governor's Office of Crime Prevention and Policy,61.0,both,0.8360655737704918
+2020.0,D26,3948.0,2,1,Department of Aging,38.7,both,102.01550387596899
+2020.0,D38,5183.0,2,2,State Board of Elections,43.8,both,118.33333333333334
+2020.0,D40,9091.0,8,6,Department of Planning,130.0,both,69.93076923076923
+2020.0,D50,1029519.0,13,5,Military Department,307.5,both,3348.029268292683
+2020.0,D53,191342.0,1,1,Maryland Institute for Emergency Medical Services Systems,94.0,both,2035.5531914893618
+2020.0,D55,65112.0,6,4,Department of Veterans and Military Families,111.0,both,586.5945945945946
+2020.0,D80,16850.0,7,1,Maryland Insurance Administration,259.0,both,65.05791505791505
+2020.0,E00,517946.0,11,7,Comptroller of Maryland,1112.9,both,465.4021026147901
+2020.0,E20,13101.0,1,1,State Treasurer's Office,60.0,both,218.35
+2020.0,E50,72744.0,35,5,State Department of Assessments and Taxation,595.3000000000001,both,122.19721149000503
+2020.0,E75,270679.0,3,2,Maryland Lottery and Gaming Control Agency,324.1,both,835.1712434433816
+2020.0,F10,48861.0,1,1,Department of Budget and Management,320.2,both,152.59525296689569
+2020.0,F50,2482.0,2,2,Department of Information Technology,220.6,both,11.251133272892112
+2020.0,G20,45066.0,1,1,Maryland State Retirement and Pension Systems,202.0,both,223.0990099009901
+2020.0,G50,28.0,1,1,Teachers and State Employees Supplemental Retirement Plans,13.0,both,2.1538461538461537
+2020.0,H00,969554.0,35,8,Department of General Services,641.0,both,1512.5647425897037
+2020.0,J00,40088829.0,34,16,Department of Transportation,10784.5,both,3717.2635727201077
+2020.0,K00,1377189.0,87,14,Department of Natural Resources,1348.8,both,1021.0475978647687
+2020.0,L00,151727.0,37,19,Department of Agriculture,394.1,both,384.9961938594265
+2020.0,M00,34772392.0,434,37,Maryland Department of Health,9975.5,both,3485.779359430605
+2020.0,N00,11550717.0,449,15,Department of Human Services,6119.0,both,1887.6805033502205
+2020.0,P00,855417.0,37,15,Maryland Department of Labor,1397.1999999999998,both,612.2366160893216
+2020.0,Q00,130675908.0,128,42,Department of Public Safety and Correctional Services,10139.4,both,12887.933013787799
+2020.0,R00,632737.0,84,15,State Department of Education,1423.9,both,444.36898658613666
+2020.0,R11,5590.0,3,1,Maryland State Library Agency,30.0,both,186.33333333333334
+2020.0,R15,121856.0,8,4,Maryland Public Broadcasting Commission,145.0,both,840.3862068965517
+2020.0,R62,9386.0,2,1,Maryland Higher Education Commission,58.0,both,161.82758620689654
+2020.0,R99,47741.0,7,1,Maryland School for the Deaf,334.5,both,142.72346786248133
+2020.0,S00,34139.0,16,11,Department of Housing and Community Development,331.0,both,103.13897280966768
+2020.0,T00,25650.0,12,9,Department of Commerce,188.0,both,136.43617021276594
+2020.0,V00,14301249.0,121,9,Department of Juvenile Services,2012.1,both,7107.623378559714
+2020.0,W00,28766338.0,33,5,Department of State Police,2462.5,both,11681.761624365483
+2023.0,B75,249000.0,2,2,Legislative Branch,801.0,both,310.8614232209738
+2023.0,C00,1699181.0,52,6,Judiciary,4143.75,both,410.0587631975867
+2023.0,C80,1348.0,2,2,Office of the Public Defender,883.5,both,1.5257498585172609
+2023.0,C81,7992.0,6,5,Office of the Attorney General,298.5,both,26.77386934673367
+2023.0,C90,8698.0,2,2,Public Service Commission,141.0,both,61.687943262411345
+2023.0,C91,3597.0,1,1,Office of People's Counsel,19.0,both,189.31578947368422
+2023.0,C96,5464.0,1,1,Uninsured Employers' Fund,13.0,both,420.3076923076923
+2023.0,C98,279.0,1,1,Workers' Compensation Commission,115.0,both,2.4260869565217393
+2023.0,D10,295.0,1,1,Executive Department - Governor,98.0,both,3.010204081632653
+2023.0,D12,8777.0,3,2,Department of Disabilities,35.0,both,250.77142857142857
+2023.0,D16,256.0,1,1,Secretary of State,24.0,both,10.666666666666666
+2023.0,D26,44.0,2,1,Department of Aging,40.0,both,1.1
+2023.0,D27,3626.0,2,1,Maryland Commission On Civil Rights,33.0,both,109.87878787878788
+2023.0,D38,1785.0,1,1,State Board of Elections,46.0,both,38.80434782608695
+2023.0,D40,3543.0,4,4,Department of Planning,127.0,both,27.89763779527559
+2023.0,D50,628080.0,10,4,Military Department,227.5,both,2760.7912087912086
+2023.0,D52,57565.0,3,2,Maryland Department of Emergency Management,74.0,both,777.9054054054054
+2023.0,D53,140189.0,1,1,Maryland Institute for Emergency Medical Services Systems,95.0,both,1475.6736842105263
+2023.0,D55,103179.0,7,5,Department of Veterans and Military Families,119.0,both,867.0504201680673
+2023.0,D80,15131.0,6,1,Maryland Insurance Administration,259.0,both,58.42084942084942
+2023.0,E00,988040.0,13,9,Comptroller of Maryland,1081.9,both,913.245216748313
+2023.0,E17,7483.0,1,1,"Alcohol, Tobacco, and Cannabis Commission",41.0,both,182.5121951219512
+2023.0,E20,5539.0,1,1,State Treasurer's Office,78.0,both,71.01282051282051
+2023.0,E50,71870.0,17,5,State Department of Assessments and Taxation,570.3000000000001,both,126.02139224969312
+2023.0,E75,156381.0,2,2,Maryland Lottery and Gaming Control Agency,364.1,both,429.5001373249107
+2023.0,F10,26561.0,3,3,Department of Budget and Management,323.4,both,82.13048855906
+2023.0,F50,1077.0,2,2,Department of Information Technology,184.0,both,5.853260869565218
+2023.0,G20,64484.0,1,1,Maryland State Retirement and Pension Systems,214.0,both,301.32710280373834
+2023.0,H00,269175.0,28,7,Department of General Services,693.0,both,388.4199134199134
+2023.0,J00,69433490.0,29,14,Department of Transportation,10767.5,both,6448.431855119573
+2023.0,K00,2003629.0,93,15,Department of Natural Resources,1379.5,both,1452.431315694092
+2023.0,L00,161132.0,41,20,Department of Agriculture,409.2,both,393.7732160312806
+2023.0,M00,40436761.0,314,33,Maryland Department of Health,10016.21,both,4037.1319091752275
+2023.0,N00,11554270.0,313,14,Department of Human Services,5970.679999999999,both,1935.1681885480382
+2023.0,P00,148717.0,26,11,Maryland Department of Labor,1356.17,both,109.65955595537432
+2023.0,Q00,172589712.0,116,35,Department of Public Safety and Correctional Services,9217.4,both,18724.33788270011
+2023.0,R00,882061.0,81,12,State Department of Education,1254.9,both,702.8934576460275
+2023.0,R11,269.0,1,1,Maryland State Library Agency,31.0,both,8.67741935483871
+2023.0,R15,120885.0,6,3,Maryland Public Broadcasting Commission,145.0,both,833.6896551724138
+2023.0,R62,19813.0,1,1,Maryland Higher Education Commission,69.0,both,287.1449275362319
+2023.0,R99,82809.0,8,1,Maryland School for the Deaf,334.5,both,247.5605381165919
+2023.0,S00,3452.0,13,7,Department of Housing and Community Development,353.0,both,9.779036827195467
+2023.0,T00,4719.0,7,6,Department of Commerce,188.0,both,25.101063829787233
+2023.0,V00,14948451.0,105,5,Department of Juvenile Services,2162.95,both,6911.140340738344
+2023.0,W00,40417499.0,37,5,Department of State Police,2546.5,both,15871.784409974474
+2024.0,B75,249000.0,2,2,Legislative Branch,801.0,both,310.8614232209738
+2024.0,C00,1344650.0,46,9,Judiciary,4159.0,both,323.3108920413561
+2024.0,C80,29096.0,3,2,Office of the Public Defender,938.5,both,31.002663825253062
+2024.0,C81,20349.0,7,7,Office of the Attorney General,360.5,both,56.44660194174757
+2024.0,C90,25623.0,2,2,Public Service Commission,147.0,both,174.30612244897958
+2024.0,C91,4427.0,1,1,Office of People's Counsel,22.0,both,201.22727272727272
+2024.0,C96,17231.0,1,1,Uninsured Employers' Fund,13.0,both,1325.4615384615386
+2024.0,C98,815.0,1,1,Workers' Compensation Commission,115.0,both,7.086956521739131
+2024.0,D12,9279.0,4,2,Department of Disabilities,37.0,both,250.78378378378378
+2024.0,D17,6568.0,1,1,Historic St. Mary's City Commission,32.0,both,205.25
+2024.0,D21,142.0,1,1,Governor's Office of Crime Prevention and Policy,65.0,both,2.1846153846153844
+2024.0,D25,122.0,1,1,Interagency Commission On School Construction,41.0,both,2.975609756097561
+2024.0,D27,1581.0,2,1,Maryland Commission On Civil Rights,38.0,both,41.60526315789474
+2024.0,D38,386.0,1,1,State Board of Elections,51.0,both,7.568627450980392
+2024.0,D40,4591.0,3,3,Department of Planning,133.0,both,34.5187969924812
+2024.0,D50,261299.0,13,4,Military Department,227.5,both,1148.567032967033
+2024.0,D52,122212.0,5,3,Maryland Department of Emergency Management,97.0,both,1259.9175257731958
+2024.0,D53,209205.0,1,1,Maryland Institute for Emergency Medical Services Systems,98.0,both,2134.7448979591836
+2024.0,D55,111586.0,7,5,Department of Veterans and Military Families,121.0,both,922.198347107438
+2024.0,D80,24185.0,7,1,Maryland Insurance Administration,259.0,both,93.37837837837837
+2024.0,D91,2029.0,1,1,West North Avenue Development Authority,9.0,both,225.44444444444446
+2024.0,E00,881320.0,10,8,Comptroller of Maryland,1132.9,both,777.9327389884367
+2024.0,E17,27520.0,2,1,"Alcohol, Tobacco, and Cannabis Commission",60.0,both,458.6666666666667
+2024.0,E20,461.0,1,1,State Treasurer's Office,96.0,both,4.802083333333333
+2024.0,E50,3363.0,10,2,State Department of Assessments and Taxation,570.3000000000001,both,5.896896370331404
+2024.0,E75,125272.0,3,2,Maryland Lottery and Gaming Control Agency,364.1,both,344.05932436143917
+2024.0,F10,27697.0,3,3,Department of Budget and Management,324.0,both,85.48456790123457
+2024.0,F50,221.0,1,1,Department of Information Technology,208.0,both,1.0625
+2024.0,G20,58106.0,1,1,Maryland State Retirement and Pension Systems,225.0,both,258.24888888888887
+2024.0,H00,876702.0,27,5,Department of General Services,703.0,both,1247.086770981508
+2024.0,I00,1940.0,1,1,Department of Service and Civic Innovation,30.8,both,62.98701298701299
+2024.0,J00,80430769.0,26,14,Department of Transportation,10767.5,both,7469.77190619921
+2024.0,K00,1837089.0,112,15,Department of Natural Resources,1469.5,both,1250.1456277645457
+2024.0,L00,316185.0,52,23,Department of Agriculture,409.2,both,772.6906158357772
+2024.0,M00,45668682.0,322,34,Maryland Department of Health,9126.53,both,5003.948050354296
+2024.0,N00,7418713.0,200,17,Department of Human Services,5978.679999999999,both,1240.8613607016935
+2024.0,P00,210188.0,33,16,Maryland Department of Labor,1440.17,both,145.9466590749703
+2024.0,Q00,197525539.0,117,37,Department of Public Safety and Correctional Services,9217.4,both,21429.637316379893
+2024.0,R00,917138.0,30,8,State Department of Education,1242.9,both,737.9016815512108
+2024.0,R15,148234.0,6,3,Maryland Public Broadcasting Commission,145.0,both,1022.303448275862
+2024.0,R62,1745.0,1,1,Maryland Higher Education Commission,72.0,both,24.23611111111111
+2024.0,R99,85311.0,7,1,Maryland School for the Deaf,340.0,both,250.91470588235293
+2024.0,S00,11649.0,12,6,Department of Housing and Community Development,355.0,both,32.81408450704225
+2024.0,T00,10949.0,8,6,Department of Commerce,189.0,both,57.93121693121693
+2024.0,V00,18040449.0,96,5,Department of Juvenile Services,2158.95,both,8356.12172583895
+2024.0,W00,42868437.0,34,5,Department of State Police,2543.5,both,16854.113229801456
+2025.0,B75,249000.0,2,2,Legislative Branch,813.0,both,306.2730627306273
+2025.0,C00,965022.0,42,9,Judiciary,4165.0,both,231.69795918367348
+2025.0,C80,17690.0,2,2,Office of the Public Defender,981.5,both,18.02343352012226
+2025.0,C81,13382.0,7,7,Office of the Attorney General,369.5,both,36.216508795669824
+2025.0,C90,38089.0,3,3,Public Service Commission,165.0,both,230.84242424242424
+2025.0,C91,3139.0,1,1,Office of People's Counsel,27.0,both,116.25925925925925
+2025.0,C96,33405.0,1,1,Uninsured Employers' Fund,13.0,both,2569.6153846153848
+2025.0,C98,897.0,1,1,Workers' Compensation Commission,115.0,both,7.8
+2025.0,D12,5183.0,5,2,Department of Disabilities,39.0,both,132.89743589743588
+2025.0,D17,8651.0,1,1,Historic St. Mary's City Commission,32.0,both,270.34375
+2025.0,D23,1134.0,1,1,Maryland Cannabis Administration,110.0,both,10.309090909090909
+2025.0,D38,449.0,1,1,State Board of Elections,55.0,both,8.163636363636364
+2025.0,D40,4565.0,6,5,Department of Planning,142.0,both,32.147887323943664
+2025.0,D50,123062.0,9,3,Military Department,227.5,both,540.9318681318681
+2025.0,D52,170501.0,2,1,Maryland Department of Emergency Management,108.0,both,1578.712962962963
+2025.0,D53,245120.0,1,1,Maryland Institute for Emergency Medical Services Systems,100.0,both,2451.2
+2025.0,D55,91797.0,7,5,Department of Veterans and Military Families,126.0,both,728.547619047619
+2025.0,D80,21069.0,6,1,Maryland Insurance Administration,274.0,both,76.89416058394161
+2025.0,D91,252.0,1,1,West North Avenue Development Authority,14.0,both,18.0
+2025.0,E00,991877.0,13,9,Comptroller of Maryland,1242.1,both,798.5484260526529
+2025.0,E17,24417.0,2,1,"Alcohol, Tobacco, and Cannabis Commission",60.0,both,406.95
+2025.0,E20,1049.0,2,2,State Treasurer's Office,96.0,both,10.927083333333334
+2025.0,E50,1515.0,11,2,State Department of Assessments and Taxation,574.3,both,2.63799407974926
+2025.0,E75,136790.0,4,3,Maryland Lottery and Gaming Control Agency,364.1,both,375.693490799231
+2025.0,F10,224344.0,3,3,Department of Budget and Management,333.0,both,673.7057057057057
+2025.0,F50,4862.0,1,1,Department of Information Technology,225.0,both,21.608888888888888
+2025.0,G20,71512.0,1,1,Maryland State Retirement and Pension Systems,232.0,both,308.2413793103448
+2025.0,H00,1429362.0,32,3,Department of General Services,727.0,both,1966.1100412654746
+2025.0,I00,528.0,1,1,Department of Service and Civic Innovation,39.0,both,13.538461538461538
+2025.0,J00,83311645.0,21,12,Department of Transportation,10910.5,both,7635.914486045553
+2025.0,K00,2337474.0,116,14,Department of Natural Resources,1501.0,both,1557.27781479014
+2025.0,L00,356822.0,39,19,Department of Agriculture,426.2,both,837.2172688878461
+2025.0,M00,50249042.0,317,35,Maryland Department of Health,10066.880000000001,both,4991.520908166184
+2025.0,N00,8806849.0,163,13,Department of Human Services,5978.679999999999,both,1473.0423772471518
+2025.0,P00,311751.0,28,14,Maryland Department of Labor,1968.57,both,158.36419329767293
+2025.0,Q00,208823496.0,118,38,Department of Public Safety and Correctional Services,9217.4,both,22655.357910039707
+2025.0,R00,845160.0,42,11,State Department of Education,1393.9,both,606.3275701269818
+2025.0,R15,135693.0,6,3,Maryland Public Broadcasting Commission,151.0,both,898.6291390728477
+2025.0,R62,14120.0,1,1,Maryland Higher Education Commission,84.0,both,168.0952380952381
+2025.0,R99,109313.0,8,1,Maryland School for the Deaf,362.5,both,301.55310344827586
+2025.0,S00,1358.0,10,6,Department of Housing and Community Development,446.0,both,3.0448430493273544
+2025.0,T00,5564.0,6,6,Department of Commerce,208.0,both,26.75
+2025.0,U00,248952.0,34,6,Department of the Environment,981.0,both,253.7737003058104
+2025.0,V00,19731693.0,108,5,Department of Juvenile Services,2155.95,both,9152.203436999931
+2025.0,W00,45625606.0,35,5,Department of State Police,2576.5,both,17708.366388511546
