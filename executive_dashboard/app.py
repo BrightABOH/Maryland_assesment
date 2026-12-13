@@ -76,7 +76,7 @@ page = st.sidebar.radio(
 )
 #page=st.sidebar.radio('Navigate',['Executive overview','Agency explorer','Staffing & DPSCS','Interstate context','Decision scenarios','Data & methodology'])
 st.sidebar.markdown('---')
-st.sidebar.caption('Nominal dollars · actual expenditure only · FY2021–22 actuals unavailable in assessment extract. No live API calls.')
+st.sidebar.caption('Nominal dollars · actual expenditure only · FY2021–22 actuals unavailable in assessment extract.')
 base=annual.set_index('Fiscal Year'); a25=base.loc[2025]; a23=base.loc[2023]
 latest=panel[panel['Fiscal Year'].eq(2025)].sort_values('Total_Overtime',ascending=False).copy()
 priority=latest[latest['Agency Code'].eq(DPSCS)].iloc[0]
